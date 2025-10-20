@@ -1,0 +1,3 @@
+#!/bin/bash
+DIRECTORY_CONTENT=$(ls "$1")
+echo $DIRECTORY_CONTENT
